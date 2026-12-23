@@ -44,20 +44,22 @@
 <body class="selection:bg-obsidian selection:text-ivory">
 
   <!-- Nawigacja -->
-  <header class="sticky top-0 z-50 bg-ivory/95 backdrop-blur border-b border-hairline">
+  <header class="sticky top-0 z-50 bg-ivory/90 backdrop-blur-md border-b border-hairline">
     <div class="max-w-6xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
       <a href="#top" class="flex items-center gap-3 shrink-0">
-        <img src="logo-mch.png" alt="Logo MCH Real Estate Investments Development" class="h-12 w-auto object-contain logo-blend" />
+        <img src="logo-mch.png" alt="Logo MCH Real Estate Investments Development" class="h-11 w-auto object-contain logo-blend" />
       </a>
 
-      <nav class="hidden md:flex items-center gap-8 text-sm text-muted">
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-muted">
         <a href="#o-mnie" class="hover:text-obsidian transition">Perspektywa i praktyka</a>
         <a href="#zakres" class="hover:text-obsidian transition">Zakres doradztwa</a>
         <a href="#doswiadczenie" class="hover:text-obsidian transition">Doświadczenie i kwalifikacje</a>
-        <a href="#kontakt" class="px-5 py-2.5 bg-obsidian text-ivory text-xs uppercase tracking-widest hover:bg-neutral-800 transition">Kontakt</a>
+        <a href="#kontakt" class="px-6 py-2.5 rounded-full bg-obsidian text-ivory text-xs uppercase tracking-widest hover:bg-neutral-800 transition shadow-sm">
+          Kontakt
+        </a>
       </nav>
 
-      <button id="mobile-menu-btn" type="button" class="md:hidden p-2 text-obsidian" aria-label="Otwórz menu">
+      <button id="mobile-menu-btn" type="button" class="md:hidden p-2 rounded-full text-obsidian hover:bg-stone transition" aria-label="Otwórz menu">
         <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
         </svg>
@@ -68,7 +70,7 @@
       <a href="#o-mnie" class="block text-muted hover:text-obsidian">Perspektywa i praktyka</a>
       <a href="#zakres" class="block text-muted hover:text-obsidian">Zakres doradztwa</a>
       <a href="#doswiadczenie" class="block text-muted hover:text-obsidian">Doświadczenie i kwalifikacje</a>
-      <a href="#kontakt" class="inline-block px-5 py-2.5 bg-obsidian text-ivory text-xs uppercase tracking-widest">Kontakt</a>
+      <a href="#kontakt" class="inline-block px-6 py-2.5 rounded-full bg-obsidian text-ivory text-xs uppercase tracking-widest">Kontakt</a>
     </div>
   </header>
 
@@ -78,9 +80,9 @@
 
       <!-- Lewa kolumna -->
       <div class="lg:col-span-7">
-        <p class="text-xs uppercase tracking-[0.22em] text-brass mb-5">
-          Niezbędny porządek przed decyzją • Lic. PFRN nr 30053
-        </p>
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-hairline text-xs uppercase tracking-[0.2em] text-brass mb-6 shadow-sm">
+          Lic. PFRN nr 30053
+        </div>
 
         <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-medium text-obsidian leading-[1.08] tracking-tight mb-6">
           Decyzje na rynku nieruchomości oparte na danych transakcyjnych i weryfikacji stanu prawnego.
@@ -91,10 +93,10 @@
         </p>
 
         <div class="flex flex-wrap gap-4">
-          <a href="#zakres" class="px-7 py-3.5 bg-obsidian text-ivory text-xs uppercase tracking-widest hover:bg-neutral-800 transition">
+          <a href="#zakres" class="px-8 py-3.5 rounded-full bg-obsidian text-ivory text-xs uppercase tracking-widest hover:bg-neutral-800 transition shadow-sm">
             Zakres doradztwa
           </a>
-          <a href="#kontakt" class="px-7 py-3.5 border border-obsidian text-obsidian text-xs uppercase tracking-widest hover:bg-stone transition">
+          <a href="#kontakt" class="px-8 py-3.5 rounded-full bg-white border border-obsidian text-obsidian text-xs uppercase tracking-widest hover:bg-stone transition shadow-sm">
             Skontaktuj się ze mną
           </a>
         </div>
@@ -123,22 +125,25 @@
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-        <article class="bg-white border border-hairline p-8">
-          <p class="text-xs uppercase tracking-[0.2em] text-brass mb-4">01. Analiza potencjału i chłonności</p>
+        <article class="bg-white border border-hairline rounded-2xl p-8 shadow-sm hover:shadow-md transition">
+          <span class="inline-block px-3 py-1 rounded-full bg-stone text-[11px] uppercase tracking-[0.18em] text-brass mb-5">01</span>
+          <h3 class="font-serif text-2xl text-obsidian mb-3">Analiza potencjału i chłonności</h3>
           <p class="text-sm sm:text-base text-muted leading-relaxed">
             Oceniam realne uwarunkowania planistyczne, dostęp do drogi publicznej, infrastrukturę techniczną oraz ograniczenia, które wpływają na płynność i cenę nieruchomości.
           </p>
         </article>
 
-        <article class="bg-white border border-hairline p-8">
-          <p class="text-xs uppercase tracking-[0.2em] text-brass mb-4">02. Analiza cenowa na bazie RCN</p>
+        <article class="bg-white border border-hairline rounded-2xl p-8 shadow-sm hover:shadow-md transition">
+          <span class="inline-block px-3 py-1 rounded-full bg-stone text-[11px] uppercase tracking-[0.18em] text-brass mb-5">02</span>
+          <h3 class="font-serif text-2xl text-obsidian mb-3">Analiza cenowa na bazie RCN</h3>
           <p class="text-sm sm:text-base text-muted leading-relaxed">
             Zestawiam oferty rynkowe z rzeczywistymi transakcjami z Rejestru Cen Nieruchomości, porządkując założenia cenowe przed wejściem na rynek lub negocjacjami.
           </p>
         </article>
 
-        <article class="bg-white border border-hairline p-8">
-          <p class="text-xs uppercase tracking-[0.2em] text-brass mb-4">03. Analiza prawna</p>
+        <article class="bg-white border border-hairline rounded-2xl p-8 shadow-sm hover:shadow-md transition">
+          <span class="inline-block px-3 py-1 rounded-full bg-stone text-[11px] uppercase tracking-[0.18em] text-brass mb-5">03</span>
+          <h3 class="font-serif text-2xl text-obsidian mb-3">Analiza prawna</h3>
           <p class="text-sm sm:text-base text-muted leading-relaxed">
             Wiedzę zdobytą przez doświadczenie jak i wykształcenie wykorzystuję w praktyce przy weryfikacji stanu prawnego nieruchomości oraz zabezpieczeniu interesów stron transakcji.
           </p>
@@ -158,28 +163,28 @@
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10">
-        <div class="bg-white border border-hairline p-8">
+        <div class="bg-white border border-hairline rounded-2xl p-8 shadow-sm hover:shadow-md transition">
           <h3 class="font-serif text-2xl text-obsidian mb-3">Grunty i tereny inwestycyjne</h3>
           <p class="text-sm sm:text-base text-muted leading-relaxed">
             Pomagam w rozpoznaniu potencjału działek, weryfikacji barier dojazdowych, mediów oraz uwarunkowań zabudowy, a także w przygotowaniu gruntu do sprzedaży lub rozmów inwestycyjnych.
           </p>
         </div>
 
-        <div class="bg-white border border-hairline p-8">
+        <div class="bg-white border border-hairline rounded-2xl p-8 shadow-sm hover:shadow-md transition">
           <h3 class="font-serif text-2xl text-obsidian mb-3">Lokale i budynki</h3>
           <p class="text-sm sm:text-base text-muted leading-relaxed">
             Wspieram przy analizie stanu prawnego, standardu technicznego oraz opłacalności zakupu lub zbycia mieszkań, domów i obiektów użytkowych — zarówno na rynku pierwotnym, jak i wtórnym.
           </p>
         </div>
 
-        <div class="bg-white border border-hairline p-8">
+        <div class="bg-white border border-hairline rounded-2xl p-8 shadow-sm hover:shadow-md transition">
           <h3 class="font-serif text-2xl text-obsidian mb-3">Analiza cenowa i badanie rynku</h3>
           <p class="text-sm sm:text-base text-muted leading-relaxed">
             Przygotowuję analizy cenowe i zestawienia porównawcze oparte na danych transakcyjnych RCN oraz aktualnym otoczeniu ofertowym, aby określić realistyczny punkt wyjścia do negocjacji.
           </p>
         </div>
 
-        <div class="bg-white border border-hairline p-8">
+        <div class="bg-white border border-hairline rounded-2xl p-8 shadow-sm hover:shadow-md transition">
           <h3 class="font-serif text-2xl text-obsidian mb-3">Sprzedaż i wynajem nieruchomości</h3>
           <p class="text-sm sm:text-base text-muted leading-relaxed">
             Prowadzę proces sprzedaży lub wynajmu w sposób uporządkowany: od strategii pozycjonowania oferty i selekcji kontaktów po koordynację ustaleń aż do finalizacji umowy.
@@ -187,7 +192,7 @@
         </div>
       </div>
 
-      <div class="bg-white border-l-2 border-brass px-6 py-5 text-xs sm:text-sm text-muted leading-relaxed">
+      <div class="bg-white border border-hairline border-l-4 border-l-brass rounded-2xl px-6 py-5 text-xs sm:text-sm text-muted leading-relaxed shadow-sm">
         <strong class="text-obsidian font-medium">Nota informacyjna:</strong> Opracowania cenowe przygotowywane przeze mnie mają charakter analityczny i orientacyjny — nie stanowią operatu szacunkowego w rozumieniu przepisów o gospodarce nieruchomościami ani porady prawnej.
       </div>
     </div>
@@ -206,25 +211,29 @@
           </h2>
 
           <ol class="relative border-l border-hairline pl-6 space-y-8">
-            <li>
+            <li class="relative">
+              <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-brass ring-4 ring-ivory"></span>
               <h3 class="font-medium text-obsidian text-base">Ekspansja i pozyskiwanie gruntów</h3>
               <p class="text-sm text-muted mt-1 leading-relaxed">
                 Analiza nieruchomości pod inwestycje deweloperskie, ocena potencjału terenów oraz współpraca z właścicielami i partnerami rynkowymi.
               </p>
             </li>
-            <li>
+            <li class="relative">
+              <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-brass/70 ring-4 ring-ivory"></span>
               <h3 class="font-medium text-obsidian text-base">Doradztwo i pośrednictwo</h3>
               <p class="text-sm text-muted mt-1 leading-relaxed">
                 Wsparcie w transakcjach na rynku pierwotnym, obsługa procesów zakupowych oraz koordynacja relacji z klientami i deweloperami.
               </p>
             </li>
-            <li>
+            <li class="relative">
+              <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-brass/50 ring-4 ring-ivory"></span>
               <h3 class="font-medium text-obsidian text-base">Doradztwo klienta na rynku deweloperskim</h3>
               <p class="text-sm text-muted mt-1 leading-relaxed">
                 Praca z ofertą mieszkaniową, analiza potrzeb nabywców oraz prowadzenie rozmów na etapie wyboru lokalu i warunków umowy.
               </p>
             </li>
-            <li>
+            <li class="relative">
+              <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-brass/30 ring-4 ring-ivory"></span>
               <h3 class="font-medium text-obsidian text-base">Pośrednictwo, sprzedaż i marketing inwestycji</h3>
               <p class="text-sm text-muted mt-1 leading-relaxed">
                 Przygotowanie nieruchomości do obrotu, działania marketingowe oraz analiza porównawcza rynku lokalnego.
@@ -241,32 +250,32 @@
           </h2>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-            <div class="bg-white border border-hairline p-6">
-              <p class="text-xs uppercase tracking-[0.18em] text-brass mb-2">Poświadczenie zawodowe</p>
+            <div class="bg-white border border-hairline rounded-2xl p-6 shadow-sm hover:shadow-md transition">
+              <span class="inline-block px-3 py-1 rounded-full bg-stone text-[10px] uppercase tracking-[0.18em] text-brass mb-3">Poświadczenie zawodowe</span>
               <h3 class="font-serif text-xl text-obsidian mb-2">Pośrednik w obrocie nieruchomościami</h3>
               <p class="text-sm text-muted leading-relaxed">
                 Polska Federacja Rynku Nieruchomości — identyfikator poświadczenia nr 30053.
               </p>
             </div>
 
-            <div class="bg-white border border-hairline p-6">
-              <p class="text-xs uppercase tracking-[0.18em] text-brass mb-2">Studia podyplomowe</p>
+            <div class="bg-white border border-hairline rounded-2xl p-6 shadow-sm hover:shadow-md transition">
+              <span class="inline-block px-3 py-1 rounded-full bg-stone text-[10px] uppercase tracking-[0.18em] text-brass mb-3">Studia podyplomowe</span>
               <h3 class="font-serif text-xl text-obsidian mb-2">Inwestycje w nieruchomości i działalność deweloperska</h3>
               <p class="text-sm text-muted leading-relaxed">
                 Uniwersytet Ekonomiczny we Wrocławiu — zarządzanie projektami, analiza ryzyka i proces inwestycyjny.
               </p>
             </div>
 
-            <div class="bg-white border border-hairline p-6">
-              <p class="text-xs uppercase tracking-[0.18em] text-brass mb-2">Studia podyplomowe</p>
+            <div class="bg-white border border-hairline rounded-2xl p-6 shadow-sm hover:shadow-md transition">
+              <span class="inline-block px-3 py-1 rounded-full bg-stone text-[10px] uppercase tracking-[0.18em] text-brass mb-3">Studia podyplomowe</span>
               <h3 class="font-serif text-xl text-obsidian mb-2">Wycena nieruchomości</h3>
               <p class="text-sm text-muted leading-relaxed">
                 Uniwersytet Ekonomiczny we Wrocławiu — metodyka analizy rynkowej i podejścia porównawcze.
               </p>
             </div>
 
-            <div class="bg-white border border-hairline p-6">
-              <p class="text-xs uppercase tracking-[0.18em] text-brass mb-2">Studia magisterskie</p>
+            <div class="bg-white border border-hairline rounded-2xl p-6 shadow-sm hover:shadow-md transition">
+              <span class="inline-block px-3 py-1 rounded-full bg-stone text-[10px] uppercase tracking-[0.18em] text-brass mb-3">Studia magisterskie</span>
               <h3 class="font-serif text-xl text-obsidian mb-2">Konsulting prawny i gospodarczy</h3>
               <p class="text-sm text-muted leading-relaxed">
                 Interdyscyplinarne studia Uniwersytetu Ekonomicznego we Wrocławiu oraz Uniwersytetu Wrocławskiego.
@@ -290,19 +299,19 @@
       </div>
 
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        <div class="bg-white border border-hairline p-6">
+        <div class="bg-white border border-hairline rounded-2xl p-6 shadow-sm">
           <p class="text-xs uppercase tracking-[0.18em] text-brass mb-2">Doradca</p>
           <p class="font-serif text-2xl text-obsidian">Miłosz Chełchowski</p>
           <p class="text-xs text-muted mt-2">Lic. PFRN nr 30053</p>
         </div>
 
-        <a href="tel:+48798084934" class="bg-white border border-hairline p-6 hover:border-obsidian transition block">
+        <a href="tel:+48798084934" class="bg-white border border-hairline rounded-2xl p-6 shadow-sm hover:border-obsidian hover:shadow-md transition block">
           <p class="text-xs uppercase tracking-[0.18em] text-brass mb-2">Telefon</p>
           <p class="text-lg font-medium text-obsidian">798 084 934</p>
           <p class="text-xs text-muted mt-2">Rozmowa telefoniczna</p>
         </a>
 
-        <div class="bg-white border border-hairline p-6 flex flex-col justify-between">
+        <div class="bg-white border border-hairline rounded-2xl p-6 shadow-sm flex flex-col justify-between">
           <div>
             <p class="text-xs uppercase tracking-[0.18em] text-brass mb-2">E-mail</p>
             <a href="mailto:milosz.chelchowski.nf@gmail.com" class="text-sm font-medium text-obsidian break-all hover:underline">
@@ -313,13 +322,13 @@
             id="copy-email-btn"
             type="button"
             data-email="milosz.chelchowski.nf@gmail.com"
-            class="mt-4 text-left text-xs uppercase tracking-widest text-brass hover:text-obsidian transition"
+            class="mt-4 inline-flex items-center justify-center px-4 py-1.5 rounded-full bg-stone text-xs uppercase tracking-widest text-brass hover:bg-obsidian hover:text-ivory transition w-fit"
           >
             Kopiuj adres
           </button>
         </div>
 
-        <a href="https://www.linkedin.com/in/milosz-chelchowsk-doradca-nieruchomosci/" target="_blank" rel="noopener noreferrer" class="bg-white border border-hairline p-6 hover:border-obsidian transition block">
+        <a href="https://www.linkedin.com/in/milosz-chelchowsk-doradca-nieruchomosci/" target="_blank" rel="noopener noreferrer" class="bg-white border border-hairline rounded-2xl p-6 shadow-sm hover:border-obsidian hover:shadow-md transition block">
           <p class="text-xs uppercase tracking-[0.18em] text-brass mb-2">LinkedIn</p>
           <p class="text-base font-medium text-obsidian">Profil zawodowy</p>
           <p class="text-xs text-muted mt-2">Otwórz w nowej karcie</p>
