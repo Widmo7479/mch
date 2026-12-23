@@ -150,46 +150,39 @@
         <!-- ==================== 2. SEKCJA HERO ==================== -->
         <section class="relative architectural-grid pt-14 pb-20 md:pt-24 md:pb-28 border-b border-stone overflow-hidden">
             <!-- Dyskretny znak wodny z oryginalnym logo MCH w tle po prawej stronie -->
-            <div class="hidden xl:flex items-center justify-center absolute -right-14 top-1/2 -translate-y-1/2 w-[560px] pointer-events-none opacity-[0.045] select-none" aria-hidden="true">
-                <img
-                    src="logo-mch.png"
-                    alt=""
-                    class="w-full h-auto object-contain logo-blend"
-                >
-            </div>
+           <div class="max-w-6xl mx-auto px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+  
+  <!-- LEWA KOLUMNA: Tekst i przyciski -->
+  <div class="lg:col-span-7">
+    <h1 class="font-serif text-4xl md:text-5xl lg:text-6xl font-medium text-neutral-900 leading-[1.12] tracking-tight mb-6">
+      Decyzje na rynku nieruchomości oparte na danych transakcyjnych i weryfikacji stanu prawnego.
+    </h1>
 
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-                <div class="max-w-4xl space-y-7">
-                    <!-- Etykieta -->
-                    <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white border border-stone text-[11px] sm:text-xs font-semibold tracking-[0.14em] uppercase text-charcoal">
-                        <span class="w-2 h-2 rounded-full bg-brass shrink-0"></span>
-                        <span>DORADCA NIERUCHOMOŚCI &bull; LICENCJA PFRN NR 30053 &bull; WROCŁAW I DOLNY ŚLĄSK</span>
-                    </div>
+    <p class="text-base md:text-lg text-neutral-600 leading-relaxed max-w-2xl mb-8">
+      Nazywam się Miłosz Chełchowski. Wspieram właścicieli nieruchomości oraz osoby ich poszukujące w rzetelnej analizie cenowej, weryfikacji prawnej i technicznej, a także w całym procesie sprzedaży lub zakupu.
+    </p>
 
-                    <!-- Nagłówek główny H1 -->
-                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-[64px] font-semibold text-obsidian leading-[1.07] tracking-tight">
-                        Decyzje na rynku nieruchomości oparte na danych transakcyjnych i weryfikacji stanu prawnego.
-                    </h1>
+    <!-- Tutaj zostaw swoje dotychczasowe przyciski (np. Zakres doradztwa / Kontakt) -->
+    <div class="flex flex-wrap gap-4">
+      <a href="#zakres" class="px-6 py-3 bg-neutral-900 text-white text-sm tracking-wide hover:bg-neutral-800 transition">
+        Zakres doradztwa
+      </a>
+      <a href="#kontakt" class="px-6 py-3 border border-neutral-900 text-neutral-900 text-sm tracking-wide hover:bg-neutral-100 transition">
+        Kontakt
+      </a>
+    </div>
+  </div>
 
-                    <!-- Lead -->
-                    <p class="text-base sm:text-lg lg:text-xl text-slate leading-relaxed max-w-3xl">
-                        Nazywam się <strong class="font-semibold text-obsidian">Miłosz Chełchowski</strong>. Wspieram właścicieli nieruchomości oraz osoby ich poszukujące w rzetelnej analizie cenowej, weryfikacji prawnej i technicznej, a także w całym procesie sprzedaży lub zakupu.
-                    </p>
+  <!-- PRAWA KOLUMNA: Duże logo -->
+  <div class="lg:col-span-5 flex justify-center lg:justify-end">
+    <img 
+      src="logo-mch.png" 
+      alt="Logo MCH Real Estate Investments Development" 
+      class="w-64 md:w-80 lg:w-full max-w-[420px] h-auto object-contain mix-blend-multiply"
+    >
+  </div>
 
-                    <!-- Przyciski CTA -->
-                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
-                        <a href="#kontakt" class="inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-xl bg-obsidian text-ivory font-medium text-sm sm:text-base hover:bg-brass transition-colors duration-300 shadow-arch">
-                            <span>Bezpośredni kontakt</span>
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
-                            </svg>
-                        </a>
-                        <a href="#zakres-doradztwa" class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-white text-obsidian border border-stone hover:border-obsidian font-medium text-sm sm:text-base transition-colors duration-300">
-                            <span>Zakres doradztwa</span>
-                        </a>
-                    </div>
-                </div>
-
+</div>
                 <!-- Kluczowe filary w architektonicznej siatce -->
                 <div class="mt-16 pt-10 border-t border-stone grid grid-cols-1 md:grid-cols-3 gap-6">
                     <div class="bg-white border border-stone rounded-2xl p-6 shadow-subtle">
